@@ -1,0 +1,44 @@
+﻿Group,Item,Specification,Material,Process,Qty,Grams each
+Structure,Plinth / spill tray + castor skirt,"400x400, R75, 1 mm skirt hides castors, 15 mm rim, rear spout, Ø8 leak-pin holes","Al 5052 2.5 mm + 1 mm skirt, powder coat",laser + fold + spot-weld -> same (prog. die >2k),1,1318
+Structure,Locking castor,"50 mm TPR, total-lock (wheel+swivel), 60 kg rated",zinc steel / TPR,bought-in,4,200
+Structure,Bayonet receiver ring,"Ø200, 3 lugs, 30° twist, detent",PA66-GF30,MJF print -> injection,1,139
+Structure,Spine,"C 50x25x3, L 805, 4 holes, anodised",Al 6063-T6,cut + drill,2,613
+Structure,Light shroud,"rear 120° arc, Ø380, 805 tall, 4 LED slots","Al 1 mm, powder coat",laser + roll,1,659
+Structure,Fastener kit,"M5 A4 x 14, M4 x 10, 1 hex key 4 mm",A4 stainless,bought-in,1,120
+Tank,Tank tube,"OD300 x 4 x 720, UV-stabilised, ends faced + chamfered",extruded PMMA,"bought-in, cut",1,3187
+Tank,Tank cup,"Ø324, socket Ø300.3, 8° cone floor, 2 O-ring grooves, side drain, bayonet spigot, 6 ribs",PP-H (samples HDPE),CNC -> injection,1,2149
+Tank,O-ring,"ID 298 x CS 5.3, 70 ShA",EPDM (peroxide cured),bought-in,2,24
+Tank,Retainer ring,"Ø324/301 x 6, 6 x M5",PP,laser-cut sheet -> injection,1,61
+Tank,Draft tube + spider,"OD160 x 1.5 x 540, 3 snap feet, 3 top centring","PETG tube, PP feet",cut + print -> moulded feet,1,539
+Tank,Lid with vent + splash baffle,"Ø300, 8 vents, centre air QD port",PP,CNC/print -> injection,1,329
+Tank,Riser + air QD,"8 mm PP riser, 6 mm keyed push fitting",PP / POM-C,bought-in,1,53
+Tank,Membrane disc diffuser,"Ø50 fine bubble, 6 mm barb",EPDM membrane / PP,bought-in,1,50
+Tank,Drain coupling + valve,1/2in dry-break (valved both halves) + quarter-turn,PP / 316 / EPDM,bought-in,1,110
+Crown,Crown deck (sealed),"Ø380 x 3, cable grommets, drip edge",ABS (samples PA12),MJF -> injection,1,357
+Crown,Crown band + screen window,"Ø380 x 73, 2.5 wall",PC/ABS,MJF -> injection,1,191
+Crown,Filter seat plate,"Ø374 x 3, Ø116 outlet",ABS,MJF -> injection,1,313
+Crown,Inlet grille (front half lifts off),"Ø380 x 298, 2 halves, 4 magnets","perforated Al 0.8 mm, powder coat",laser/punch + roll,1,461
+Crown,Fan inlet plate + cam lever,"Ø224, quarter-turn cam lifts 8 mm, gasket face",ABS + POM cam,MJF -> injection,1,288
+Crown,Crown upper shell,Ø380 x 125,PC/ABS,MJF -> injection,1,402
+Crown,Outlet grille (top),"Ø380, 36 radial slots","PC/ABS, Dark Silver",MJF -> injection,1,309
+Crown,Acoustic liner,"12 mm PET felt, 0.1 m²",PET felt,die-cut,1,150
+Crown,Seat gasket + fan mounts,Ø206/120 x 4 + 4 isolators,EPDM 40 ShA,die-cut / bought-in,1,131
+Crown,Fan,"Ø190 backward-curved EC, 24 V, PWM + tach, ~2,100 rpm",PA / steel,bought-in,1,780
+Crown,Air pump,"24 V brushless diaphragm, ≥20 kPa @ 8-12 L/min, tach",-,bought-in,1,450
+Crown,Pump box + isolators,"110x75x60, EVA foam lined, 4 grommets, labyrinth vent",PP + EVA,print -> moulded,1,71
+Crown,Air line + check valve,"6 mm PU, 0.4 m, DN6 check valve",PU / PP-EPDM,bought-in,1,30
+Electronics,Power supply,"Mean Well GST90A24, 100-240 V in, 24 V 3.75 A, Level VI",-,bought-in,1,0
+Electronics,"Mains cord, regional",IEC C14 US/EU/UK/IN per order,-,bought-in,1,0
+Electronics,DC cable + inlet,"2 m 2x0.75 mm², GX16-2 locking, keyed",-,bought-in,1,120
+Electronics,Controller carrier PCB,"24 V in, TVS/fuse, 5 V buck, 3 x MOSFET PWM, tach/pressure/leak/level in, HW pump watchdog",FR4 2-layer,JLC PCBA,1,60
+Electronics,Controller enclosure,"IP54, 110x70x45, 2 glands",PC,bought-in,1,290
+Electronics,Display + MCU,"ESP32-S3 4.3in 800x480 IPS capacitive touch, Wi-Fi/BLE",-,bought-in,1,190
+Electronics,Air-quality sensor,"Sensirion SEN66: PM1-10, CO2, VOC, NOx, RH, T",-,bought-in,1,30
+Electronics,Air-line pressure sensor,0-40 kPa gauge,-,bought-in,1,5
+Electronics,Leak + level sensing,"2 SS pins in tray, capacitive level strip on tube",316 / flex PCB,bought-in,1,10
+Electronics,Harness,"keyed JST-VH, spine conduit, 1 connector per module",-,made -> CM,1,250
+Light,LED bar,"24 V COB 10 W/m, 0.7 m, 4000 K + 660 nm, IP67 sleeve, Al channel + diffuser",-,bought-in,4,105
+Kit,Drain & refill kit,"reversible 24 V impeller pump 12 L/min, 2 m hose, QD half",-,bought-in,1,0
+Kit,Packaging,"2 cartons (5-ply), moulded-pulp inserts",paper / pulp,die-cut -> pulp tool,1,0
+Kit,Quick-start + care cards,"2 picture cards, QR to video",paper,print,1,0
+Filter,HEPA + carbon cartridge (first one in box),Xiaomi Mi 2/3/Pro compatible Ø200 x 290,-,bought-in,1,620

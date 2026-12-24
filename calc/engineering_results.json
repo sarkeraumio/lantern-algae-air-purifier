@@ -1,0 +1,195 @@
+{
+ "mass": {
+  "dry_kg": 15.59,
+  "filter_kg": 0.62,
+  "culture_L": 40.9,
+  "height_mm": 1385,
+  "footprint": "400 x 400"
+ },
+ "tip": [
+  {
+   "layout": "lantern",
+   "state": "empty",
+   "culture_L": 0.0,
+   "mass_kg": 16.2,
+   "cg_x": 2.1,
+   "cg_y": -24.7,
+   "cg_z": 560,
+   "tip_nominal": 13.6,
+   "tip_worst": 12.1,
+   "edge_worst": 120,
+   "water_top": null
+  },
+  {
+   "layout": "lantern",
+   "state": "half",
+   "culture_L": 20.4,
+   "mass_kg": 37.1,
+   "cg_x": 0.9,
+   "cg_y": -10.8,
+   "cg_z": 396,
+   "tip_nominal": 20.7,
+   "tip_worst": 18.7,
+   "edge_worst": 134,
+   "water_top": 422
+  },
+  {
+   "layout": "lantern",
+   "state": "full",
+   "culture_L": 40.9,
+   "mass_kg": 57.9,
+   "cg_x": 0.6,
+   "cg_y": -6.9,
+   "cg_z": 461,
+   "tip_nominal": 18.4,
+   "tip_worst": 16.6,
+   "edge_worst": 138,
+   "water_top": 731
+  }
+ ],
+ "tip_conventional": [
+  {
+   "layout": "conventional",
+   "state": "empty",
+   "culture_L": 0.0,
+   "mass_kg": 16.2,
+   "cg_x": 2.1,
+   "cg_y": -24.7,
+   "cg_z": 660,
+   "tip_nominal": 11.6,
+   "tip_worst": 10.3,
+   "edge_worst": 120,
+   "water_top": null
+  },
+  {
+   "layout": "conventional",
+   "state": "half",
+   "culture_L": 20.4,
+   "mass_kg": 37.1,
+   "cg_x": 0.9,
+   "cg_y": -10.8,
+   "cg_z": 726,
+   "tip_nominal": 11.6,
+   "tip_worst": 10.4,
+   "edge_worst": 134,
+   "water_top": 422
+  },
+  {
+   "layout": "conventional",
+   "state": "full",
+   "culture_L": 40.9,
+   "mass_kg": 57.9,
+   "cg_x": 0.6,
+   "cg_y": -6.9,
+   "cg_z": 856,
+   "tip_nominal": 10.1,
+   "tip_worst": 9.1,
+   "edge_worst": 138,
+   "water_top": 731
+  }
+ ],
+ "hoop": {
+  "depth_m": 0.63,
+  "p_kPa": 6.49,
+  "sigma_MPa": 0.24,
+  "PMMA_long_term_design_MPa": 5.0,
+  "SF": 21
+ },
+ "spine": {
+  "section": "2 x C 50x25x3 6063-T6 at 250/290 deg",
+  "I_min_mm4": 32814,
+  "crown_kg": 5.11,
+  "F_to_tip_full_N": 57,
+  "M_base_Nm": 84.2,
+  "sigma_MPa": 45.3,
+  "yield_MPa": 160,
+  "SF": 3.5,
+  "crown_deflection_100N_mm": 7.7,
+  "single_spine_note": "first iteration with ONE C50x20x3 gave SF 1.1 and 29 mm deflection -> rejected"
+ },
+ "aeration": {
+  "submergence_m": 0.614,
+  "need_kPa_rho1050": 10.8,
+  "spec_kPa": 20,
+  "margin": 1.85,
+  "air_L_min": 8,
+  "vvm": 0.2,
+  "U_gas_riser_mm_s": 6.9,
+  "gas_holdup_riser": 0.012,
+  "K_bottom": 24.7,
+  "liquid_up_m_s": 0.16,
+  "liquid_down_m_s": 0.066,
+  "bottom_gap_m_s": 0.17,
+  "loop_time_s": 13.3,
+  "spirulina_settling_mm_s": "0.1-1 (filaments, worst case aggregates)",
+  "margin_vs_settling": 66
+ },
+ "air": {
+  "filter": "Xiaomi Mi 2/3/Pro compatible, \u00d8200 x 290",
+  "filter_face_m2": 0.182,
+  "flow_max_m3h": 330,
+  "face_vel_max_m_s": 0.5,
+  "dp_filter_max_Pa": 140,
+  "fan": "\u00d8190 backward-curved EC, 24 V, ~2,100 rpm max",
+  "single_pass_eff": 0.9,
+  "CADR_max_m3h": 297,
+  "flow_low_m3h": 90,
+  "CADR_low_m3h": 81,
+  "inlet_slot_area_m2": 0.094,
+  "inlet_vel_max_m_s": 1.0,
+  "outlet": "vertical, top, 36 radial slots -> throws clean air to ceiling; inlet 0.94-1.24 m horizontal: no short-circuit",
+  "inlet_note": "inlet slot velocity >3 m/s at max is noisy -> production grille = perforated 2 mm holes 40% open (0.1 m2, 0.9 m/s)"
+ },
+ "noise_dBA_1m": {
+  "low_sources": {
+   "fan_90m3h": 30.7,
+   "pump_in_box": 28,
+   "bubbles_draft_tube": 26
+  },
+  "low_total": 33.4,
+  "fan_off_total": 30.1,
+  "max_sources": {
+   "fan_330m3h": 58.9,
+   "pump_in_box": 28,
+   "bubbles": 26
+  },
+  "max_total": 58.9
+ },
+ "power": {
+  "loads_W": {
+   "fan 24 V EC max": 30,
+   "air pump 24 V": 10,
+   "LED 4 x 0.7 m x 10 W/m": 28,
+   "display + SEN66 + MCU": 4
+  },
+  "total_W": 72,
+  "brick": "Mean Well GST90A24 (90 W, 24 V 3.75 A)",
+  "margin": 1.25
+ },
+ "drain_refill": {
+  "connect_min": 0.5,
+  "pump_out_min": 3.4,
+  "rinse_min": 1.5,
+  "refill_min": 3.4,
+  "close_min": 0.5,
+  "total_min": 9.3
+ },
+ "cartons": [
+  {
+   "carton": "C1 tank kit: tube, cup, draft tube, lid, 2 spines, shroud, LED bars",
+   "dims_mm": "360 x 360 x 880",
+   "gross_kg": 9.4,
+   "vol_kg": 22.8,
+   "chargeable_kg": 22.8
+  },
+  {
+   "carton": "C2 crown kit: crown (assembled, filter inside), plinth + castors, brick, drain kit",
+   "dims_mm": "420 x 420 x 650",
+   "gross_kg": 9.8,
+   "vol_kg": 22.9,
+   "chargeable_kg": 22.9
+  }
+ ],
+ "chargeable_per_unit_kg": 45.7,
+ "actual_per_unit_kg": 19.2
+}
