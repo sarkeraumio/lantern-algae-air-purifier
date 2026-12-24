@@ -1,6 +1,9 @@
 # Lantern: Algae Air Purifier
 
-![Lantern in three finishes](images/finishes.png)
+<p align="center">
+  <img src="images/model.png" alt="Lantern 3D model in Fusion 360" height="420">
+  <img src="images/front_and_back.jpg" alt="Front and back views of the 3D model" height="420">
+</p>
 
 A design study for a 1.39 m tall air purifier that combines a 41 L living algae column with a HEPA and carbon filter.
 
